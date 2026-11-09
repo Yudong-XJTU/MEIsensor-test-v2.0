@@ -421,6 +421,13 @@ def Main(processes: list[parallel_task.MEIsensorWorker]):
         annotate.run_svan_annotation(config)
         log.info(f"SVAN annotation finished in {time.monotonic() - svan_start_time:.2f}s.")
 
+        # Dfam subfamily + activity annotation of every call
+        if config.vcf is not None:
+            import subfamily
+            subfam_start_time = time.monotonic()
+            subfamily.annotate_subfamilies(config, config.vcf)
+            log.info(f"Subfamily annotation finished in {time.monotonic() - subfam_start_time:.2f}s.")
+
     log.info(f"Analysis finished in {time.monotonic() - analysis_start_time:.2f}s.")
     log.info("")
 

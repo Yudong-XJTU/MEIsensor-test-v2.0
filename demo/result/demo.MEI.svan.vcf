@@ -1,0 +1,257 @@
+##fileformat=VCFv4.2
+##fileDate=20261109
+##source=MEIsensor-2.0.0
+##reference=None
+##contig=<ID=chr1,assembly=None,length=248956422,species=>
+##contig=<ID=chr10,assembly=None,length=133797422,species=>
+##contig=<ID=chr11,assembly=None,length=135086622,species=>
+##contig=<ID=chr11_KI270721v1_random,assembly=None,length=100316,species=>
+##contig=<ID=chr12,assembly=None,length=133275309,species=>
+##contig=<ID=chr13,assembly=None,length=114364328,species=>
+##contig=<ID=chr14,assembly=None,length=107043718,species=>
+##contig=<ID=chr14_GL000009v2_random,assembly=None,length=201709,species=>
+##contig=<ID=chr14_GL000194v1_random,assembly=None,length=191469,species=>
+##contig=<ID=chr14_GL000225v1_random,assembly=None,length=211173,species=>
+##contig=<ID=chr14_KI270722v1_random,assembly=None,length=194050,species=>
+##contig=<ID=chr14_KI270723v1_random,assembly=None,length=38115,species=>
+##contig=<ID=chr14_KI270724v1_random,assembly=None,length=39555,species=>
+##contig=<ID=chr14_KI270725v1_random,assembly=None,length=172810,species=>
+##contig=<ID=chr14_KI270726v1_random,assembly=None,length=43739,species=>
+##contig=<ID=chr15,assembly=None,length=101991189,species=>
+##contig=<ID=chr15_KI270727v1_random,assembly=None,length=448248,species=>
+##contig=<ID=chr16,assembly=None,length=90338345,species=>
+##contig=<ID=chr16_KI270728v1_random,assembly=None,length=1872759,species=>
+##contig=<ID=chr17,assembly=None,length=83257441,species=>
+##contig=<ID=chr17_GL000205v2_random,assembly=None,length=185591,species=>
+##contig=<ID=chr17_KI270729v1_random,assembly=None,length=280839,species=>
+##contig=<ID=chr17_KI270730v1_random,assembly=None,length=112551,species=>
+##contig=<ID=chr18,assembly=None,length=80373285,species=>
+##contig=<ID=chr19,assembly=None,length=58617616,species=>
+##contig=<ID=chr1_KI270706v1_random,assembly=None,length=175055,species=>
+##contig=<ID=chr1_KI270707v1_random,assembly=None,length=32032,species=>
+##contig=<ID=chr1_KI270708v1_random,assembly=None,length=127682,species=>
+##contig=<ID=chr1_KI270709v1_random,assembly=None,length=66860,species=>
+##contig=<ID=chr1_KI270710v1_random,assembly=None,length=40176,species=>
+##contig=<ID=chr1_KI270711v1_random,assembly=None,length=42210,species=>
+##contig=<ID=chr1_KI270712v1_random,assembly=None,length=176043,species=>
+##contig=<ID=chr1_KI270713v1_random,assembly=None,length=40745,species=>
+##contig=<ID=chr1_KI270714v1_random,assembly=None,length=41717,species=>
+##contig=<ID=chr2,assembly=None,length=242193529,species=>
+##contig=<ID=chr20,assembly=None,length=64444167,species=>
+##contig=<ID=chr21,assembly=None,length=46709983,species=>
+##contig=<ID=chr22,assembly=None,length=50818468,species=>
+##contig=<ID=chr22_KI270731v1_random,assembly=None,length=150754,species=>
+##contig=<ID=chr22_KI270732v1_random,assembly=None,length=41543,species=>
+##contig=<ID=chr22_KI270733v1_random,assembly=None,length=179772,species=>
+##contig=<ID=chr22_KI270734v1_random,assembly=None,length=165050,species=>
+##contig=<ID=chr22_KI270735v1_random,assembly=None,length=42811,species=>
+##contig=<ID=chr22_KI270736v1_random,assembly=None,length=181920,species=>
+##contig=<ID=chr22_KI270737v1_random,assembly=None,length=103838,species=>
+##contig=<ID=chr22_KI270738v1_random,assembly=None,length=99375,species=>
+##contig=<ID=chr22_KI270739v1_random,assembly=None,length=73985,species=>
+##contig=<ID=chr2_KI270715v1_random,assembly=None,length=161471,species=>
+##contig=<ID=chr2_KI270716v1_random,assembly=None,length=153799,species=>
+##contig=<ID=chr3,assembly=None,length=198295559,species=>
+##contig=<ID=chr3_GL000221v1_random,assembly=None,length=155397,species=>
+##contig=<ID=chr4,assembly=None,length=190214555,species=>
+##contig=<ID=chr4_GL000008v2_random,assembly=None,length=209709,species=>
+##contig=<ID=chr5,assembly=None,length=181538259,species=>
+##contig=<ID=chr5_GL000208v1_random,assembly=None,length=92689,species=>
+##contig=<ID=chr6,assembly=None,length=170805979,species=>
+##contig=<ID=chr7,assembly=None,length=159345973,species=>
+##contig=<ID=chr8,assembly=None,length=145138636,species=>
+##contig=<ID=chr9,assembly=None,length=138394717,species=>
+##contig=<ID=chr9_KI270717v1_random,assembly=None,length=40062,species=>
+##contig=<ID=chr9_KI270718v1_random,assembly=None,length=38054,species=>
+##contig=<ID=chr9_KI270719v1_random,assembly=None,length=176845,species=>
+##contig=<ID=chr9_KI270720v1_random,assembly=None,length=39050,species=>
+##contig=<ID=chrEBV,assembly=None,length=171823,species=>
+##contig=<ID=chrM,assembly=None,length=16569,species=>
+##contig=<ID=chrUn_GL000195v1,assembly=None,length=182896,species=>
+##contig=<ID=chrUn_GL000213v1,assembly=None,length=164239,species=>
+##contig=<ID=chrUn_GL000214v1,assembly=None,length=137718,species=>
+##contig=<ID=chrUn_GL000216v2,assembly=None,length=176608,species=>
+##contig=<ID=chrUn_GL000218v1,assembly=None,length=161147,species=>
+##contig=<ID=chrUn_GL000219v1,assembly=None,length=179198,species=>
+##contig=<ID=chrUn_GL000220v1,assembly=None,length=161802,species=>
+##contig=<ID=chrUn_GL000224v1,assembly=None,length=179693,species=>
+##contig=<ID=chrUn_GL000226v1,assembly=None,length=15008,species=>
+##contig=<ID=chrUn_KI270302v1,assembly=None,length=2274,species=>
+##contig=<ID=chrUn_KI270303v1,assembly=None,length=1942,species=>
+##contig=<ID=chrUn_KI270304v1,assembly=None,length=2165,species=>
+##contig=<ID=chrUn_KI270305v1,assembly=None,length=1472,species=>
+##contig=<ID=chrUn_KI270310v1,assembly=None,length=1201,species=>
+##contig=<ID=chrUn_KI270311v1,assembly=None,length=12399,species=>
+##contig=<ID=chrUn_KI270312v1,assembly=None,length=998,species=>
+##contig=<ID=chrUn_KI270315v1,assembly=None,length=2276,species=>
+##contig=<ID=chrUn_KI270316v1,assembly=None,length=1444,species=>
+##contig=<ID=chrUn_KI270317v1,assembly=None,length=37690,species=>
+##contig=<ID=chrUn_KI270320v1,assembly=None,length=4416,species=>
+##contig=<ID=chrUn_KI270322v1,assembly=None,length=21476,species=>
+##contig=<ID=chrUn_KI270329v1,assembly=None,length=1040,species=>
+##contig=<ID=chrUn_KI270330v1,assembly=None,length=1652,species=>
+##contig=<ID=chrUn_KI270333v1,assembly=None,length=2699,species=>
+##contig=<ID=chrUn_KI270334v1,assembly=None,length=1368,species=>
+##contig=<ID=chrUn_KI270335v1,assembly=None,length=1048,species=>
+##contig=<ID=chrUn_KI270336v1,assembly=None,length=1026,species=>
+##contig=<ID=chrUn_KI270337v1,assembly=None,length=1121,species=>
+##contig=<ID=chrUn_KI270338v1,assembly=None,length=1428,species=>
+##contig=<ID=chrUn_KI270340v1,assembly=None,length=1428,species=>
+##contig=<ID=chrUn_KI270362v1,assembly=None,length=3530,species=>
+##contig=<ID=chrUn_KI270363v1,assembly=None,length=1803,species=>
+##contig=<ID=chrUn_KI270364v1,assembly=None,length=2855,species=>
+##contig=<ID=chrUn_KI270366v1,assembly=None,length=8320,species=>
+##contig=<ID=chrUn_KI270371v1,assembly=None,length=2805,species=>
+##contig=<ID=chrUn_KI270372v1,assembly=None,length=1650,species=>
+##contig=<ID=chrUn_KI270373v1,assembly=None,length=1451,species=>
+##contig=<ID=chrUn_KI270374v1,assembly=None,length=2656,species=>
+##contig=<ID=chrUn_KI270375v1,assembly=None,length=2378,species=>
+##contig=<ID=chrUn_KI270376v1,assembly=None,length=1136,species=>
+##contig=<ID=chrUn_KI270378v1,assembly=None,length=1048,species=>
+##contig=<ID=chrUn_KI270379v1,assembly=None,length=1045,species=>
+##contig=<ID=chrUn_KI270381v1,assembly=None,length=1930,species=>
+##contig=<ID=chrUn_KI270382v1,assembly=None,length=4215,species=>
+##contig=<ID=chrUn_KI270383v1,assembly=None,length=1750,species=>
+##contig=<ID=chrUn_KI270384v1,assembly=None,length=1658,species=>
+##contig=<ID=chrUn_KI270385v1,assembly=None,length=990,species=>
+##contig=<ID=chrUn_KI270386v1,assembly=None,length=1788,species=>
+##contig=<ID=chrUn_KI270387v1,assembly=None,length=1537,species=>
+##contig=<ID=chrUn_KI270388v1,assembly=None,length=1216,species=>
+##contig=<ID=chrUn_KI270389v1,assembly=None,length=1298,species=>
+##contig=<ID=chrUn_KI270390v1,assembly=None,length=2387,species=>
+##contig=<ID=chrUn_KI270391v1,assembly=None,length=1484,species=>
+##contig=<ID=chrUn_KI270392v1,assembly=None,length=971,species=>
+##contig=<ID=chrUn_KI270393v1,assembly=None,length=1308,species=>
+##contig=<ID=chrUn_KI270394v1,assembly=None,length=970,species=>
+##contig=<ID=chrUn_KI270395v1,assembly=None,length=1143,species=>
+##contig=<ID=chrUn_KI270396v1,assembly=None,length=1880,species=>
+##contig=<ID=chrUn_KI270411v1,assembly=None,length=2646,species=>
+##contig=<ID=chrUn_KI270412v1,assembly=None,length=1179,species=>
+##contig=<ID=chrUn_KI270414v1,assembly=None,length=2489,species=>
+##contig=<ID=chrUn_KI270417v1,assembly=None,length=2043,species=>
+##contig=<ID=chrUn_KI270418v1,assembly=None,length=2145,species=>
+##contig=<ID=chrUn_KI270419v1,assembly=None,length=1029,species=>
+##contig=<ID=chrUn_KI270420v1,assembly=None,length=2321,species=>
+##contig=<ID=chrUn_KI270422v1,assembly=None,length=1445,species=>
+##contig=<ID=chrUn_KI270423v1,assembly=None,length=981,species=>
+##contig=<ID=chrUn_KI270424v1,assembly=None,length=2140,species=>
+##contig=<ID=chrUn_KI270425v1,assembly=None,length=1884,species=>
+##contig=<ID=chrUn_KI270429v1,assembly=None,length=1361,species=>
+##contig=<ID=chrUn_KI270435v1,assembly=None,length=92983,species=>
+##contig=<ID=chrUn_KI270438v1,assembly=None,length=112505,species=>
+##contig=<ID=chrUn_KI270442v1,assembly=None,length=392061,species=>
+##contig=<ID=chrUn_KI270448v1,assembly=None,length=7992,species=>
+##contig=<ID=chrUn_KI270465v1,assembly=None,length=1774,species=>
+##contig=<ID=chrUn_KI270466v1,assembly=None,length=1233,species=>
+##contig=<ID=chrUn_KI270467v1,assembly=None,length=3920,species=>
+##contig=<ID=chrUn_KI270468v1,assembly=None,length=4055,species=>
+##contig=<ID=chrUn_KI270507v1,assembly=None,length=5353,species=>
+##contig=<ID=chrUn_KI270508v1,assembly=None,length=1951,species=>
+##contig=<ID=chrUn_KI270509v1,assembly=None,length=2318,species=>
+##contig=<ID=chrUn_KI270510v1,assembly=None,length=2415,species=>
+##contig=<ID=chrUn_KI270511v1,assembly=None,length=8127,species=>
+##contig=<ID=chrUn_KI270512v1,assembly=None,length=22689,species=>
+##contig=<ID=chrUn_KI270515v1,assembly=None,length=6361,species=>
+##contig=<ID=chrUn_KI270516v1,assembly=None,length=1300,species=>
+##contig=<ID=chrUn_KI270517v1,assembly=None,length=3253,species=>
+##contig=<ID=chrUn_KI270518v1,assembly=None,length=2186,species=>
+##contig=<ID=chrUn_KI270519v1,assembly=None,length=138126,species=>
+##contig=<ID=chrUn_KI270521v1,assembly=None,length=7642,species=>
+##contig=<ID=chrUn_KI270522v1,assembly=None,length=5674,species=>
+##contig=<ID=chrUn_KI270528v1,assembly=None,length=2983,species=>
+##contig=<ID=chrUn_KI270529v1,assembly=None,length=1899,species=>
+##contig=<ID=chrUn_KI270530v1,assembly=None,length=2168,species=>
+##contig=<ID=chrUn_KI270538v1,assembly=None,length=91309,species=>
+##contig=<ID=chrUn_KI270539v1,assembly=None,length=993,species=>
+##contig=<ID=chrUn_KI270544v1,assembly=None,length=1202,species=>
+##contig=<ID=chrUn_KI270548v1,assembly=None,length=1599,species=>
+##contig=<ID=chrUn_KI270579v1,assembly=None,length=31033,species=>
+##contig=<ID=chrUn_KI270580v1,assembly=None,length=1553,species=>
+##contig=<ID=chrUn_KI270581v1,assembly=None,length=7046,species=>
+##contig=<ID=chrUn_KI270582v1,assembly=None,length=6504,species=>
+##contig=<ID=chrUn_KI270583v1,assembly=None,length=1400,species=>
+##contig=<ID=chrUn_KI270584v1,assembly=None,length=4513,species=>
+##contig=<ID=chrUn_KI270587v1,assembly=None,length=2969,species=>
+##contig=<ID=chrUn_KI270588v1,assembly=None,length=6158,species=>
+##contig=<ID=chrUn_KI270589v1,assembly=None,length=44474,species=>
+##contig=<ID=chrUn_KI270590v1,assembly=None,length=4685,species=>
+##contig=<ID=chrUn_KI270591v1,assembly=None,length=5796,species=>
+##contig=<ID=chrUn_KI270593v1,assembly=None,length=3041,species=>
+##contig=<ID=chrUn_KI270741v1,assembly=None,length=157432,species=>
+##contig=<ID=chrUn_KI270742v1,assembly=None,length=186739,species=>
+##contig=<ID=chrUn_KI270743v1,assembly=None,length=210658,species=>
+##contig=<ID=chrUn_KI270744v1,assembly=None,length=168472,species=>
+##contig=<ID=chrUn_KI270745v1,assembly=None,length=41891,species=>
+##contig=<ID=chrUn_KI270746v1,assembly=None,length=66486,species=>
+##contig=<ID=chrUn_KI270747v1,assembly=None,length=198735,species=>
+##contig=<ID=chrUn_KI270748v1,assembly=None,length=93321,species=>
+##contig=<ID=chrUn_KI270749v1,assembly=None,length=158759,species=>
+##contig=<ID=chrUn_KI270750v1,assembly=None,length=148850,species=>
+##contig=<ID=chrUn_KI270751v1,assembly=None,length=150742,species=>
+##contig=<ID=chrUn_KI270752v1,assembly=None,length=27745,species=>
+##contig=<ID=chrUn_KI270753v1,assembly=None,length=62944,species=>
+##contig=<ID=chrUn_KI270754v1,assembly=None,length=40191,species=>
+##contig=<ID=chrUn_KI270755v1,assembly=None,length=36723,species=>
+##contig=<ID=chrUn_KI270756v1,assembly=None,length=79590,species=>
+##contig=<ID=chrUn_KI270757v1,assembly=None,length=71251,species=>
+##contig=<ID=chrX,assembly=None,length=156040895,species=>
+##contig=<ID=chrY,assembly=None,length=57227415,species=>
+##contig=<ID=chrY_KI270740v1_random,assembly=None,length=37240,species=>
+##INFO=<ID=ITYPE_N,Number=.,Type=String,Description="Type of insertion: solo, partnered, orphan, PSD (Processed pseudogene), VNTR">
+##INFO=<ID=INS_LEN,Number=1,Type=Integer,Description="Insertion length">
+##INFO=<ID=PERC_RESOLVED,Number=1,Type=Float,Description="Percentage of the inserted sequence that has been resolved">
+##INFO=<ID=MT_COORD,Number=.,Type=String,Description="Mitochrondrial coordinates the inserted sequence derives from">
+##INFO=<ID=NB_MOTIFS,Number=1,Type=Integer,Description="Number of motifs within a VNTR">
+##INFO=<ID=MOTIFS,Number=.,Type=String,Description="Comma separated list of motifs within a VNTR">
+##INFO=<ID=DUP_COORD,Number=.,Type=String,Description="Genomic coordinates for the duplicated sequence">
+##INFO=<ID=STRAND,Number=.,Type=String,Description="Insertion DNA strand (+ or -)">
+##INFO=<ID=FAM_N,Number=.,Type=String,Description="Transposon family">
+##INFO=<ID=REPEAT_BKP,Number=.,Type=String,Description="Reference repeat at the insertion breakpoint. Format: class,family,repBegCoord,repEndCoord,strand,milliDiv">
+##INFO=<ID=NOT_CANONICAL,Number=0,Type=Flag,Description="Not canonical MEI">
+##INFO=<ID=CONFORMATION,Number=.,Type=String,Description="Insertion conformation">
+##INFO=<ID=CONFORMATION_EXT,Number=.,Type=String,Description="Detailed insertion conformation, including the length for each component">
+##INFO=<ID=RT_LEN,Number=1,Type=Integer,Description="Length of the piece of the inserted sequence corresponding to a transposon">
+##INFO=<ID=TSD_LEN,Number=1,Type=Integer,Description="Target site duplication length">
+##INFO=<ID=TSD_SEQ,Number=.,Type=String,Description="Target site duplication sequence">
+##INFO=<ID=HEXAMER_LEN,Number=1,Type=Integer,Description="Hexamer sequence length">
+##INFO=<ID=HEXAMER_SEQ,Number=.,Type=String,Description="Hexamer sequence at the 5-prime end">
+##INFO=<ID=VNTR_LEN,Number=1,Type=Integer,Description="VNTR sequence length">
+##INFO=<ID=VNTR_COORD,Number=.,Type=String,Description="VNTR begin and end position in the insert">
+##INFO=<ID=POLYA_LEN,Number=.,Type=String,Description="Poly(A) length">
+##INFO=<ID=POLYA_SEQ,Number=.,Type=String,Description="Poly(A) sequence">
+##INFO=<ID=SRC_GENE,Number=.,Type=String,Description="Source Gene Name">
+##INFO=<ID=NB_EXONS,Number=1,Type=Integer,Description="Number of exons retrotransposed, processed pseudogene">
+##INFO=<ID=ORPHAN_TD_LEN,Number=1,Type=Integer,Description="Orphan transduction length">
+##INFO=<ID=ORPHAN_TD_COORD,Number=.,Type=String,Description="Orphan transduction coordinates">
+##INFO=<ID=ORPHAN_TD_MAPQ,Number=.,Type=String,Description="MAPQ for orphan transduction hit">
+##INFO=<ID=ORPHAN_TD_SEQ,Number=.,Type=String,Description="Orphan transduction sequence">
+##INFO=<ID=5PRIME_NB_TD,Number=1,Type=Integer,Description="Number of 5-prime transductions">
+##INFO=<ID=5PRIME_TD_LEN,Number=.,Type=String,Description="Lengths for 5-prime transductions">
+##INFO=<ID=5PRIME_TD_COORD,Number=.,Type=String,Description="Genomic coordinates for 5-prime transductions">
+##INFO=<ID=5PRIME_TD_MAPQ,Number=.,Type=String,Description="MAPQ for 5-prime transduction hits">
+##INFO=<ID=5PRIME_TD_SEQ,Number=.,Type=String,Description="Sequences for 5-prime transductions">
+##INFO=<ID=5PRIME_MOB_GENE,Number=.,Type=String,Description="Gene name that is mobilized via a 5-prime transduction">
+##INFO=<ID=3PRIME_NB_TD,Number=1,Type=Integer,Description="Number of 3-prime transductions">
+##INFO=<ID=3PRIME_TD_LEN,Number=.,Type=String,Description="Lengths for 3-prime transductions">
+##INFO=<ID=3PRIME_TD_COORD,Number=.,Type=String,Description="Genomic coordinates for 3-prime transductions">
+##INFO=<ID=3PRIME_TD_MAPQ,Number=.,Type=String,Description="MAPQ for 3-prime transduction hits">
+##INFO=<ID=3PRIME_TD_SEQ,Number=.,Type=String,Description="Sequences for 3-prime transductions">
+##INFO=<ID=3PRIME_MOB_GENE,Number=.,Type=String,Description="Gene name that is mobilized via a 3-prime transduction">
+##INFO=<ID=5PRIME_TEMP_LEN,Number=1,Type=Integer,Description="Length for 5-prime templated insertion">
+##INFO=<ID=5PRIME_TEMP_COORD,Number=.,Type=String,Description="Genomic coordinates for 5-prime templated insertion">
+##INFO=<ID=5PRIME_TEMP_SEQ,Number=.,Type=String,Description="Sequence for 5-prime templated insertion">
+##INFO=<ID=INTERNAL_TEMP_LEN,Number=1,Type=Integer,Description="Length for internal templated insertion">
+##INFO=<ID=INTERNAL_TEMP_COORD,Number=.,Type=String,Description="Genomic coordinates for internal templated insertion">
+##INFO=<ID=INTERNAL_TEMP_SEQ,Number=.,Type=String,Description="Sequence for internal templated insertion">
+##INFO=<ID=3PRIME_TEMP_LEN,Number=1,Type=Integer,Description="Length for 3-prime templated insertion">
+##INFO=<ID=3PRIME_TEMP_COORD,Number=.,Type=String,Description="Genomic coordinates for 3-prime templated insertion">
+##INFO=<ID=3PRIME_TEMP_SEQ,Number=.,Type=String,Description="Sequence for 3-prime templated insertion">
+##INFO=<ID=NESTED_LEN,Number=1,Type=Integer,Description="Lengths for nested 3-prime mei event">
+##INFO=<ID=NESTED_FAM,Number=.,Type=String,Description="Family for nested mei">
+##INFO=<ID=NESTED_COORD,Number=.,Type=String,Description="MEI consensus coordinates for nested mei">
+##INFO=<ID=NESTED_MAPQ,Number=.,Type=String,Description="MAPQ for nested mei hits">
+##INFO=<ID=NESTED_SEQ,Number=.,Type=String,Description="Sequence for nested mei">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE
+chr3	110032909	MEIsensor.LINE1.INS	T	AAAAAAATTTATGCCATTCTCAGTAAACTATCGCAAGAACAAAAAACCAAACACCGCATATTCTCACTCATAGGTGGGAATTGAACAATGAGATCACATGGACACAGGAAGGGGAATATCACACTCTGGGGACTGTGGTGGGGTCGGGGGAGGGGGGAGGGATAGCATTGGGAGATATACCTAATGCTAGATGACACGTTAGTGGGTGCAGCGCACCAGCATGGCACATGTATACATATGTAACTAACCTGCACAATGTGCACATGTACCCTAAAACTTAGAGTATAATAAAAAAAAAAATTAAAAAAATAAAAAAATAAATAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAGAACAGATATATGACCTAAGTTCCAACAATCAGATATGACTTTAAGAGACATGAATGCATAAACAAGACAAGCAAGAAACCTGTTCTATATGGGGGGAAAGAATAGTGGTAGAAGCCTCCCGTTCTTCAGAGGCGGCAGTAATATTTTCACTAGCACATTTTCCCAGCATAAGCACTGTTTCTGTAATTAGCCTTTAGCCTGGCTCTGAGTCTCCTTGAGATTTTGTAAGCTTTCTAATAGTCTGAATAAATTCATTTTCTGTGTAAAAAAAAA	60	PASS	ITYPE_N=partnered;INS_LEN=627;PERC_RESOLVED=88.99521531100478;STRAND=+;FAM_N=L1;CONFORMATION=TRUN+FOR+POLYA+TD+POLYA;CONFORMATION_EXT=TRUN(5747,0-5747)+FOR(276,5747-6023);RT_LEN=276;TSD_LEN=10;TSD_SEQ=AAAAAAATTT;POLYA_LEN=10;POLYA_SEQ=TAAAAAAAAA;3PRIME_NB_TD=1;3PRIME_TD_LEN=262;3PRIME_TD_COORD=chr6:77939707-77939969;3PRIME_TD_MAPQ=60;3PRIME_TD_SEQ=AACAGATATATGACCTAAGTTCCAACAATCAGATATGACTTTAAGAGACATGAATGCATAAACAAGACAAGCAAGAAACCTGTTCTATATGGGGGGAAAGAATAGTGGTAGAAGCCTCCCGTTCTTCAGAGGCGGCAGTAATATTTTCACTAGCACATTTTCCCAGCATAAGCACTGTTTCTGTAATTAGCCTTTAGCCTGGCTCTGAGTCTCCTTGAGATTTTGTAAGCTTTCTAATAGTCTGAATAAATTCATTTTCTGT	
+chr3	112747857	MEIsensor.SVA.INS	A	TATTTTTCTTCCTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTAAATTTATTTTTTTATTGATAATTCTTGGGTGTTTCTCACAGAGGGGGATTTGGCAGGGTCATGGGACAATAGTGGAGGGAAGGTCAGCAGATAAACAAGTGAACAAAGGTCTCTGGTTTTCCTAGGCAGAGGACCCTGCGGCCTTCCGCAGTGTTTGTGTCCCTGATTACTTGAGATTAGGGATTGGTGATGACTCTTAACGAGCATGCTGCCTTCAAGCATCTGTTTAACAAAGCACATCTTGCACCGCCCTTAATCCATTTAACCCTGAGTGGACACAGCACATGTTTCAGAGAGCACAGGGTTGGGGGTAAGGTCACAGATCAACAGGATCCCAAGGCAGAGGAATTTTTCTTAGTGCAGAACAAAATGAAAAGTCTCCCATGTCTACTTCTTTCTACACAGACACGGCAACCATCCGATTTCTCAATCTTTTCCCCACCTTTCCCGCCTTTCTATTCCACAAAGCCGCCATTGTCATCCTGGCCCGTTCTCAATGAGCTGTTGGGCACACCTCCCAGACGGGGTGGTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCTGGGCGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGTCGGGGGGCTGACCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCAGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCAGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCTCTCCCGGACGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCACCTCCCTCGCGGACGGGGCGGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCCGGGGGCTGACCCCCCCACCTCCCTCGCGGACGGGGCAGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCACCTCCCTCGCGGACGGGGCAGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCACCTCCCTTGCGGACGGGGCGGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGTGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCACCTCCCTCGCGGACGGGGCGGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCGCGGACGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCACCTCCCTCGCGGACGGGGCAGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACGGGGCGGCTGGCCGGGCAGGGGGGCTGACCCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCGGGGAGCCGACACCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCGGGGGGCCAACCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCAGACGGGGCGGCTGGCCGGGCGGAGGGCTGACCCCCCCACCTCCCTCCCGGACGGGGCGGCTGGCCGGGCAGAGGGGCTCCTCACTTCCCAGTAGGGGCGGCCGGGCAGAGGCGCCCCTCACCTCCCGGACCGGGCGGCTGGCCGTGCGGGGGGCTGACCCCCCCACCTCCCTCCCGGATGGCACGGCTGGCCGGGCAGGGGGCTGACCCCCCACCTCCCTCCCGGATGGGGCGGCTGGCCGGGCGGGGGGCTGACCCCCCCTCACCTCCCTCCCGGACGGGGTGGCTGCCGGGCGGAGATGCTCCTCACTTCCCAGATGGGGTGGCTGCTGGGCGGAGAGGCTCCTCACTTCTCAGACGGGGCAGCTGCCGGGCGGAGGGGCTCCTCACTTCTCAGACGGGGTGGTTGCCAGGCAGAGGGTCTCCTCACTTCTCAGACGGGGCGGCCGGGCAGAGACGCTCCTCACCTCCCAGACGGGGTCTCGGCCGGGCAGAGGCGCTCCTCACATCCCAGATGGGGCGGTGGGGCAGAGGCGCTCCCCACATCTCAGACGATGGGCGGCCGGGCAGAGACGCTCCTCACTTCCTAGATGTGATGGCGGCTGGGAAGAGGCGCTCCTCACTTCCTAGATGGGATGGCGGCCGGGCGGAGACGCTCCTCACTTCCCAGACTGGGCGGCCGGGCAGAGGGCCTCCTCACATCCCAGACGATGGGCGGCCAGGCAGAGACACTCCTCACTTCCCAGACGGGGGTGGCGGCCGGGCAGAGGCTGCAATCTCGGCACTTTGGGAGGCCAAGGCAGGCGGCTGGGAGGTGGAGGTTGTAGTGAGCCGAGATCACGCCACTGCACTCCAGCCTGGGCACCATTGAGCACTGAGTGAACGAGACTCCGTCTGCAATCCTGGCACCTCGGGAGGCCGAGGTTGGCGGATCACTGGCGGTTAGGGGCTGGAGACCGGCCCGGCCAACACAGCGAAACCCCGTCTCCACCAAAACCAGTCAGGCGTGGCGGCGCGTGCCTGCAATCGCAGGCACTCGGCAGGCTGAGGCAGGAGAATCAGGCAGGGAGGTTGCAGTGAGCCGAGATGGCAGCAGTACAGTCCAGCTTCGGCTCCGCATGAGAGGGAGACCGTGGGGAGAGGGAGACGGAGACGGAGACAGAGACGGAGGGAGACGGAGAGGGAGACGGAGACGGAGACGGAGACGGAGACGGAGACGGAGACGGAGACAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGC	60	PASS	ITYPE_N=solo;INS_LEN=3456;PERC_RESOLVED=100.0;STRAND=-;FAM_N=SVA;CONFORMATION=Hexamer+Alu-like+VNTR+SINE-R+POLYA;RT_LEN=3238;HEXAMER_LEN=158;HEXAMER_SEQ=GGGAGAGGGAGACGGAGACGGAGACAGAGACGGAGGGAGACGGAGAGGGAGACGGAGACGGAGACGGAGACGGAGACGGAGACGGAGACGGAGACAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGAGGGAGA;VNTR_LEN=2097;VNTR_COORD=274-2371;POLYA_LEN=60;POLYA_SEQ=AATAAAAAAATAAATTTAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGGAAGAAAAATA	
+chr3	112854810	MEIsensor.ALU.INS	t	AAAAAGTGGGCAGACGGCCGGGCGTGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGTGGATCATGAGGTCAGGAGATCGAGACCATCCTGGCTAACACAGTGAAACCCCGTCTCTACTAAAAATACAAAAAATTAGCCGGGAGCGGTGGCGGGCTCCTGTAGTCCCAGCTACTTGAGAGGCTGAGGCAGGAGAATGGCGTGAACCCAGGAGGCGGAGCTTGCAGTGAGCCGAGATCGCGCCACTGCACTCCAGCCTGGGCGACAGAGCCAGACGCTGTCTCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA	60	PASS	ITYPE_N=solo;INS_LEN=329;PERC_RESOLVED=97.26443768996961;STRAND=+;FAM_N=Alu;CONFORMATION=FOR+POLYA;CONFORMATION_EXT=FOR(281,0-281);RT_LEN=281;TSD_LEN=6;TSD_SEQ=AAAAAG;POLYA_LEN=33;POLYA_SEQ=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA	

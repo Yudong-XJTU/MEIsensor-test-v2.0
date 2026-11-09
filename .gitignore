@@ -8,9 +8,11 @@ cache/
 # local test outputs and run artifacts (not part of the release)
 test_output/
 *.svan_work/
+*.subfam_work/
 memory-*.csv
 smoke.MEI.vcf*
 final.MEI.vcf*
+demo.MEI.vcf*
 
 # local leftover of the previous major version
 MEIsensor(V1.0)/

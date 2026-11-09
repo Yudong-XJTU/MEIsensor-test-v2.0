@@ -104,6 +104,11 @@ class Config(argparse.Namespace):
                                    "MEIsensor VCF")
         ann_args.add_argument("--svan-keep-tmp", action="store_true", default=False,
                               help="Keep SVAN's temporary working directory (tmp/).")
+        ann_args.add_argument("--subfam-consensus", metavar="FASTA", type=str, default=None,
+                              help="Dfam subfamily consensus FASTA used by the subfamily/activity "
+                                   "annotation of --annotate (L1 3'-end + Alu + SVA entries; requires "
+                                   "blastn/makeblastdb). Default: the library shipped at "
+                                   "src/dfam_subfamilies.fa")
 
     def __init__(self, *args, **kwargs):
         # super().__init__(**kwargs)
@@ -174,6 +179,7 @@ class Config(argparse.Namespace):
         self.svan_trf = kwargs.get("svan_trf", getattr(self, "svan_trf", "trf"))
         self.svan_out = kwargs.get("svan_out", getattr(self, "svan_out", None))
         self.svan_keep_tmp = kwargs.get("svan_keep_tmp", getattr(self, "svan_keep_tmp", False))
+        self.subfam_consensus = kwargs.get("subfam_consensus", getattr(self, "subfam_consensus", None))
 
         # Postprocessing, QC and output parameters
         self.output_rnames = kwargs.get("output_rnames", False)
